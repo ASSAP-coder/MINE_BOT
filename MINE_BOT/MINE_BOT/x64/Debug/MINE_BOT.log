@@ -1,0 +1,7 @@
+﻿  auto_keys.cpp
+C:\Users\Матвей\Desktop\MINE_BOT\auto_keys.cpp(153,55): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\Users\Матвей\Desktop\MINE_BOT\auto_keys.cpp(153,55): warning C4267:         with
+C:\Users\Матвей\Desktop\MINE_BOT\auto_keys.cpp(153,55): warning C4267:         [
+C:\Users\Матвей\Desktop\MINE_BOT\auto_keys.cpp(153,55): warning C4267:             _Ty=int
+C:\Users\Матвей\Desktop\MINE_BOT\auto_keys.cpp(153,55): warning C4267:         ]
+  MINE_BOT.vcxproj -> C:\Users\Матвей\Desktop\MINE_BOT\x64\Debug\MINE_BOT.exe
